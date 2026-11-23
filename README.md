@@ -2,16 +2,18 @@
 
 # 🏛️ IF-BUU 1:1 Craft
 
-**A 1:1 Scale Interactive Digital Twin of the Faculty of Informatics, Burapha University (BUU) — Built for BUU Open House & Innovation Hub 2026**
+**Walk through Burapha University’s Faculty of Informatics in Minecraft, recreated at one block per meter for BUU Open House & Innovation Hub 2026.**
 
-[English](README.md) | [ภาษาไทย](README.th.md)
+English | [ภาษาไทย](README.th.md)
+
+[Try the datapack or server](#-quick-start) · [Explore the floor directory](docs/03-floor-directory.md)
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11%20Java%20%26%20Bedrock-4E9A06?style=for-the-badge&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
 [![PaperMC](https://img.shields.io/badge/Server-PaperMC%20%2B%20GeyserMC-2B7DE9?style=for-the-badge)](https://papermc.io/)
 [![BlueMap](https://img.shields.io/badge/3D%20Web%20Map-BlueMap-00B4D8?style=for-the-badge)](https://bluemap.bluecolored.io/)
 [![Scale](https://img.shields.io/badge/Scale-1%3A1%20(1%20Block%20%3D%201%20Meter)-F59E0B?style=for-the-badge)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](LICENSE)
-[![Release](https://img.shields.io/badge/Release-v3.2.0-7C3AED?style=for-the-badge)](#roadmap--v32-status)
+[![Roadmap](https://img.shields.io/badge/Roadmap-v3.2-7C3AED?style=for-the-badge)](#-roadmap--v32-status)
 
 <br/>
 
@@ -20,6 +22,8 @@
 *3D BlueMap render of **v1.0.0** — featuring the 11-storey tower, iconic curved front podium, 8F–11F step-back wing, rooftop solar arrays, and Fueang Fa Road.*
 
 </div>
+
+<!-- Maintainers: Update the English README first, then mirror the change in README.th.md. -->
 
 ---
 

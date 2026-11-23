@@ -2,16 +2,18 @@
 
 # 🏛️ IF-BUU 1:1 Craft
 
-**โปรเจกต์จำลองอาคารคณะวิทยาการสารสนเทศ ม.บูรพา (BUU) แบบสเกล 1:1 ใน Minecraft — สำหรับงาน BUU Open House & Innovation Hub 2026**
+**เดินสำรวจอาคารคณะวิทยาการสารสนเทศ มหาวิทยาลัยบูรพาใน Minecraft ที่จำลองในสเกลหนึ่งบล็อกต่อหนึ่งเมตร สำหรับงาน BUU Open House & Innovation Hub 2026**
 
-[English](README.md) | [ภาษาไทย](README.th.md)
+[English](README.md) | ภาษาไทย
+
+[ลองใช้ datapack หรือเปิดเซิร์ฟเวอร์](#-วิธีเริ่มต้นใช้งาน-quick-start) · [ดูผังแต่ละชั้น](docs/03-floor-directory.md)
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11%20Java%20%26%20Bedrock-4E9A06?style=for-the-badge&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
 [![PaperMC](https://img.shields.io/badge/Server-PaperMC%20%2B%20GeyserMC-2B7DE9?style=for-the-badge)](https://papermc.io/)
 [![BlueMap](https://img.shields.io/badge/3D%20Web%20Map-BlueMap-00B4D8?style=for-the-badge)](https://bluemap.bluecolored.io/)
 [![Scale](https://img.shields.io/badge/Scale-1%3A1%20(1%20%E0%B8%9A%E0%B8%A5%E0%B9%87%E0%B8%AD%E0%B8%81%20%3D%201%20%E0%B9%80%E0%B8%A1%E0%B8%95%E0%B8%A3)-F59E0B?style=for-the-badge)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](LICENSE)
-[![Release](https://img.shields.io/badge/Release-v3.2.0-7C3AED?style=for-the-badge)](#สถานะการพัฒนา-v32-roadmap)
+[![Roadmap](https://img.shields.io/badge/Roadmap-v3.2-7C3AED?style=for-the-badge)](#-สถานะการพัฒนา-v32-roadmap)
 
 <br/>
 
