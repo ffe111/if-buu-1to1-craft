@@ -99,7 +99,7 @@ Needs Python 3.10+ and Java 21 or newer.
 ```bash
 git clone https://github.com/ffe111/if-buu-1to1-craft.git
 cd if-buu-1to1-craft
-python server/setup_server.py        # PaperMC, Geyser, Floodgate, BlueMap, FAWE + datapack
+python server/setup_server.py        # PaperMC, Geyser, Floodgate, ViaVersion, BlueMap, FAWE + datapack
 ```
 
 Create `server/eula.txt` containing `eula=true` (after reading the [Minecraft EULA](https://www.minecraft.net/eula)), start `server/start_server.bat`, then type in the console:
@@ -114,7 +114,7 @@ setworldspawn 31 0 5
 | :--- | :--- |
 | Java Edition 1.21.11 | `<server-ip>:25565` |
 | Web browser (BlueMap) | `http://<server-ip>:8100` |
-| Bedrock (phone / tablet) | `<server-ip>:19132` — **needs [ViaVersion](https://ci.viaversion.com/job/ViaVersion/)**, not bundled and not yet tested |
+| Bedrock (phone / tablet) | `<server-ip>`, port `19132` — sign in with a Microsoft account; no Java account needed |
 
 For BlueMap, set `accept-download: true` in `server/plugins/BlueMap/core.conf`, then run `bluemap reload`.
 
@@ -165,7 +165,7 @@ Help is welcome — each of these needs real-world information:
 - [ ] **DMI Lab room number:** placed in `IF-7T04` for now.
 - [ ] **Storey heights:** waiting for as-built drawings or an on-site measurement.
 - [ ] **West façade:** based on oblique satellite imagery only.
-- [ ] **Bedrock support:** add and test ViaVersion.
+- [ ] **Real Bedrock devices:** joining and the lift are tested with a simulated client on the local machine; a phone or tablet with a Microsoft sign-in has not been tried yet.
 - [ ] **Open House extras:** NPC guides and quiz stations.
 
 ## 🎉 BUU Open House & Innovation Hub 2026

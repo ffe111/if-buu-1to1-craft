@@ -1,10 +1,11 @@
 """
-Download PaperMC + Open-Source Open House Plugins (GeyserMC, Floodgate, BlueMap, FAWE)
+Download PaperMC + Open-Source Open House Plugins (GeyserMC, Floodgate, ViaVersion, BlueMap, FAWE)
 and sync the 1:1 Faculty of Informatics Datapack into server/world/datapacks/.
 """
 
 import argparse
 import json
+import re
 import shutil
 from pathlib import Path
 from urllib.parse import quote
@@ -42,9 +43,10 @@ def get_paper_url(mc_version: str) -> tuple[str, str]:
     return dl["url"], dl["name"]
 
 
-def get_modrinth_plugin(slug: str, mc_version: str) -> tuple[str, str] | None:
+def get_modrinth_plugin(slug: str, mc_version: str, release_only: bool = False) -> tuple[str, str] | None:
     loaders = quote('["paper","spigot","bukkit"]')
-    versions = fetch_json(f"https://api.modrinth.com/v2/project/{slug}/version?loaders={loaders}")
+    versions = fetch_json(f"https://api.modrinth.com/v2/project/{slug}/version?loaders={loaders}"
+                          + ("&version_type=release" if release_only else ""))
     for v in versions:
         if mc_version in v.get("game_versions", []):
             f = v["files"][0]
@@ -56,8 +58,19 @@ def get_modrinth_plugin(slug: str, mc_version: str) -> tuple[str, str] | None:
     return None
 
 
+def configure_geyser():
+    """Let Bedrock players join with their own account (Floodgate) instead of needing a Java one."""
+    cfg = PLUGINS_DIR / "Geyser-Spigot" / "config.yml"
+    if not cfg.exists():  # Geyser fills in every other default on first start
+        cfg.parent.mkdir(parents=True, exist_ok=True)
+        cfg.write_text("java:\n  auth-type: floodgate\nconfig-version: 12\n", encoding="utf-8")
+    else:
+        text = cfg.read_text(encoding="utf-8")
+        cfg.write_text(re.sub(r"(?m)^(  auth-type:).*$", r"\1 floodgate", text), encoding="utf-8")
+
+
 def main():
-    parser = argparse.ArgumentParser(description="Setup PaperMC + GeyserMC + BlueMap + FAWE server")
+    parser = argparse.ArgumentParser(description="Setup PaperMC + GeyserMC + ViaVersion + BlueMap + FAWE server")
     parser.add_argument("--mc-version", default="1.21.11", help="Minecraft Paper version (default: 1.21.11)")
     args = parser.parse_args()
     mc_ver = args.mc_version
@@ -83,13 +96,16 @@ def main():
         PLUGINS_DIR / "floodgate-spigot.jar",
     )
 
-    for slug in ("bluemap", "fastasyncworldedit"):
-        res = get_modrinth_plugin(slug, mc_ver)
+    # ViaVersion is required: current Geyser speaks a newer Java protocol than Paper 1.21.11
+    for slug in ("viaversion", "bluemap", "fastasyncworldedit"):
+        res = get_modrinth_plugin(slug, mc_ver, release_only=slug == "viaversion")
         if res:
             url, fname = res
             download_file(url, PLUGINS_DIR / fname)
         else:
             print(f"  [WARN] Could not find Modrinth release for {slug}")
+
+    configure_geyser()
 
     print("3. Syncing 1:1 Datapack -> server/world/datapacks/if_buu_1to1 ...")
     if DATAPACK_SRC.exists():
