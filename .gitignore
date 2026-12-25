@@ -39,7 +39,14 @@ server/help.yml
 server/permissions.yml
 server/spigot.yml
 server/wepif.yml
+server/server.properties
+server/.console_history
 
 # OS
 .DS_Store
 Thumbs.db
+
+# Public faculty documents (contain staff names / internal IPs) and archived satellite tiles: keep local
+references/official/
+data/osm/wayback/
+references/floorplans/rectified/

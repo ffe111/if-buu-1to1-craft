@@ -64,6 +64,10 @@ def main():
 
     PLUGINS_DIR.mkdir(parents=True, exist_ok=True)
 
+    props = SERVER_DIR / "server.properties"
+    if not props.exists():  # flat world with the street surface at y=-1
+        shutil.copy(SERVER_DIR / "server.properties.example", props)
+
     print(f"1. Fetching PaperMC {mc_ver} from Fill v3 API...")
     paper_url, paper_name = get_paper_url(mc_ver)
     download_file(paper_url, SERVER_DIR / "paper.jar")
@@ -100,7 +104,7 @@ def main():
     print("\nSetup complete! Next steps:")
     print("  1) Accept the Minecraft EULA by creating server/eula.txt with: eula=true")
     print("  2) Run start_server.bat")
-    print("  3) In server console, run: execute positioned 0 0 0 run function if_buu:build_all")
+    print("  3) In server console, run: forceload add -64 -56 84 60, then: execute positioned 0 0 0 run function if_buu:build_all")
     print("  4) Open BlueMap 3D Web Viewer at http://localhost:8100")
 
 

@@ -1,10 +1,14 @@
 import queue
+import re
 import subprocess
 import sys
 import threading
 import time
 from pathlib import Path
 from urllib.request import urlopen
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+from building import LEVEL, world
 
 SERVER_DIR = Path(__file__).resolve().parent
 
@@ -41,7 +45,12 @@ def main():
     stop_sent = False
     start = time.time()
     ready_time = 0.0
+    expected = 0
     timeout = 120
+
+    def check(x: int, y: int, z: int, block: str) -> str:
+        """Block test at plan coordinates (metres on the 51 x 36 grid)."""
+        return "execute if block {} {} {} minecraft:{}".format(*world(x, y, z), block)
 
     def send(c: str):
         print(f">>> {c}")
@@ -68,22 +77,39 @@ def main():
             print("\n=== Server Ready! Running integration checks ===")
             send("plugins")
             send("datapack list")
-            send("setworldspawn 30 0 5")
+            send("setworldspawn 31 0 5")
             send("forceload add -64 -56 84 60")
             send("execute positioned 0 0 0 run function if_buu:build_all")
-            send("execute if block 38 -1 0 minecraft:yellow_concrete")
-            send("execute if block -3 65 -17 minecraft:daylight_detector")
-            send("execute if block -24 30 27 minecraft:blue_concrete")
-            send("execute if block 14 6 -17 minecraft:green_wool")
-            send("execute if block 5 7 -16 minecraft:bookshelf")
-            send("execute if block 16 13 4 minecraft:warped_stairs")
-            send("execute if block -2 35 16 minecraft:lightning_rod")
-            send("execute if block 12 38 -17 minecraft:quartz_slab")
-            send("execute if block 0 53 -5 minecraft:red_concrete")
-            send("execute if block 52 -1 14 minecraft:water")
-            send("execute if block -31 -3 18 minecraft:gray_concrete")
-            send("execute if block -20 0 -28 minecraft:iron_block")
+            send(check(63, -2, 18, "yellow_concrete"))
+            send(check(30, 54, 23, "daylight_detector"))
+            send(check(51, 30, 28, "blue_concrete"))
+            send(check(6, LEVEL["2F"], 8, "green_wool"))
+            send(check(4, LEVEL["2F"] + 1, 16, "bookshelf"))
+            send(check(28, LEVEL["3F"] + 1, 4, "warped_stairs"))
+            send(check(27, LEVEL["7F"], 16, "cyan_wool"))
+            send(check(43, LEVEL["7F"] + 2, 31, "lightning_rod"))
+            send(check(26, LEVEL["8F"] + 1, 17, "quartz_slab"))
+            send(check(12, LEVEL["11F"] + 1, 14, "red_concrete"))
+            send(check(77, -2, 32, "water"))
+            send(check(55, 16, 35, "smooth_stone"))
             send("execute if entity @e[type=minecraft:text_display,tag=if_buu_label]")
+            # every room sign survived placement, and every lift landing is standable
+            funcs = SERVER_DIR.parent / "world/datapacks/if_buu_1to1/data/if_buu/function"
+            signs = set()
+            for f in funcs.glob("0*.mcfunction"):
+                for row in f.read_text(encoding="utf-8").splitlines():
+                    hit = re.match(r"setblock ~(-?\d+) ~(-?\d+) ~(-?\d+) minecraft:oak_wall_sign", row)
+                    if hit:
+                        signs.add(hit.groups())
+            for pos in sorted(signs):
+                send("execute if block {} {} {} minecraft:oak_wall_sign".format(*pos))
+            for fid, level in LEVEL.items():
+                if fid == "RF":
+                    continue
+                send(check(15, level + 1, 28, "air"))
+                send(check(15, level + 2, 28, "air"))
+                send("execute unless block {} {} {} minecraft:air".format(*world(15, level, 28)))
+            expected = 13 + len(signs) + 3 * (len(LEVEL) - 1)
             send("scoreboard objectives list")
             send("save-all")
             commands_sent = True
@@ -105,12 +131,12 @@ def main():
     rc = proc.wait(timeout=30)
     print(f"\nServer exited with code {rc}")
 
-    errors = [l for l in lines if "ERROR" in l]
+    errors = [l for l in lines if "ERROR" in l or "Test failed" in l]
     passed = sum(1 for l in lines if "Test passed" in l)
-    print(f"Summary: block_tests_passed={passed}/13, errors={len(errors)}")
+    print(f"Summary: block_tests_passed={passed}/{expected}, errors={len(errors)}")
     for e in errors[:10]:
         print("  ERR:", e)
-    sys.exit(0 if (rc == 0 and passed == 13 and len(errors) == 0) else 1)
+    sys.exit(0 if (rc == 0 and passed == expected and len(errors) == 0) else 1)
 
 
 if __name__ == "__main__":

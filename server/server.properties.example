@@ -1,5 +1,4 @@
 #Minecraft server properties
-#Fri Nov 20 00:10:37 GMT+07:00 2026
 accepts-transfers=false
 allow-flight=true
 broadcast-console-to-ops=true
@@ -33,7 +32,7 @@ management-server-allowed-origins=
 management-server-enabled=false
 management-server-host=localhost
 management-server-port=0
-management-server-secret=kLtLe5LXoTRpn3dwehhM37YeqfJFrLXfWBA632Hn
+management-server-secret=
 management-server-tls-enabled=true
 management-server-tls-keystore=
 management-server-tls-keystore-password=

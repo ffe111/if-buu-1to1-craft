@@ -8,9 +8,9 @@ fill ~-29 ~-6 ~19 ~0 ~4 ~58 minecraft:air
 fill ~1 ~-6 ~-54 ~35 ~4 ~-20 minecraft:air
 fill ~1 ~-6 ~-19 ~35 ~4 ~18 minecraft:air
 fill ~1 ~-6 ~19 ~35 ~4 ~58 minecraft:air
-fill ~36 ~-6 ~-54 ~70 ~4 ~-20 minecraft:air
-fill ~36 ~-6 ~-19 ~70 ~4 ~18 minecraft:air
-fill ~36 ~-6 ~19 ~70 ~4 ~58 minecraft:air
+fill ~36 ~-6 ~-54 ~82 ~4 ~-20 minecraft:air
+fill ~36 ~-6 ~-19 ~82 ~4 ~18 minecraft:air
+fill ~36 ~-6 ~19 ~82 ~4 ~58 minecraft:air
 fill ~-60 ~5 ~-54 ~-30 ~15 ~-20 minecraft:air
 fill ~-60 ~5 ~-19 ~-30 ~15 ~18 minecraft:air
 fill ~-60 ~5 ~19 ~-30 ~15 ~58 minecraft:air
@@ -20,9 +20,9 @@ fill ~-29 ~5 ~19 ~0 ~15 ~58 minecraft:air
 fill ~1 ~5 ~-54 ~35 ~15 ~-20 minecraft:air
 fill ~1 ~5 ~-19 ~35 ~15 ~18 minecraft:air
 fill ~1 ~5 ~19 ~35 ~15 ~58 minecraft:air
-fill ~36 ~5 ~-54 ~70 ~15 ~-20 minecraft:air
-fill ~36 ~5 ~-19 ~70 ~15 ~18 minecraft:air
-fill ~36 ~5 ~19 ~70 ~15 ~58 minecraft:air
+fill ~36 ~5 ~-54 ~82 ~15 ~-20 minecraft:air
+fill ~36 ~5 ~-19 ~82 ~15 ~18 minecraft:air
+fill ~36 ~5 ~19 ~82 ~15 ~58 minecraft:air
 fill ~-60 ~16 ~-54 ~-30 ~26 ~-20 minecraft:air
 fill ~-60 ~16 ~-19 ~-30 ~26 ~18 minecraft:air
 fill ~-60 ~16 ~19 ~-30 ~26 ~58 minecraft:air
@@ -32,9 +32,9 @@ fill ~-29 ~16 ~19 ~0 ~26 ~58 minecraft:air
 fill ~1 ~16 ~-54 ~35 ~26 ~-20 minecraft:air
 fill ~1 ~16 ~-19 ~35 ~26 ~18 minecraft:air
 fill ~1 ~16 ~19 ~35 ~26 ~58 minecraft:air
-fill ~36 ~16 ~-54 ~70 ~26 ~-20 minecraft:air
-fill ~36 ~16 ~-19 ~70 ~26 ~18 minecraft:air
-fill ~36 ~16 ~19 ~70 ~26 ~58 minecraft:air
+fill ~36 ~16 ~-54 ~82 ~26 ~-20 minecraft:air
+fill ~36 ~16 ~-19 ~82 ~26 ~18 minecraft:air
+fill ~36 ~16 ~19 ~82 ~26 ~58 minecraft:air
 fill ~-60 ~27 ~-54 ~-30 ~37 ~-20 minecraft:air
 fill ~-60 ~27 ~-19 ~-30 ~37 ~18 minecraft:air
 fill ~-60 ~27 ~19 ~-30 ~37 ~58 minecraft:air
@@ -44,9 +44,9 @@ fill ~-29 ~27 ~19 ~0 ~37 ~58 minecraft:air
 fill ~1 ~27 ~-54 ~35 ~37 ~-20 minecraft:air
 fill ~1 ~27 ~-19 ~35 ~37 ~18 minecraft:air
 fill ~1 ~27 ~19 ~35 ~37 ~58 minecraft:air
-fill ~36 ~27 ~-54 ~70 ~37 ~-20 minecraft:air
-fill ~36 ~27 ~-19 ~70 ~37 ~18 minecraft:air
-fill ~36 ~27 ~19 ~70 ~37 ~58 minecraft:air
+fill ~36 ~27 ~-54 ~82 ~37 ~-20 minecraft:air
+fill ~36 ~27 ~-19 ~82 ~37 ~18 minecraft:air
+fill ~36 ~27 ~19 ~82 ~37 ~58 minecraft:air
 fill ~-60 ~38 ~-54 ~-30 ~48 ~-20 minecraft:air
 fill ~-60 ~38 ~-19 ~-30 ~48 ~18 minecraft:air
 fill ~-60 ~38 ~19 ~-30 ~48 ~58 minecraft:air
@@ -56,9 +56,9 @@ fill ~-29 ~38 ~19 ~0 ~48 ~58 minecraft:air
 fill ~1 ~38 ~-54 ~35 ~48 ~-20 minecraft:air
 fill ~1 ~38 ~-19 ~35 ~48 ~18 minecraft:air
 fill ~1 ~38 ~19 ~35 ~48 ~58 minecraft:air
-fill ~36 ~38 ~-54 ~70 ~48 ~-20 minecraft:air
-fill ~36 ~38 ~-19 ~70 ~48 ~18 minecraft:air
-fill ~36 ~38 ~19 ~70 ~48 ~58 minecraft:air
+fill ~36 ~38 ~-54 ~82 ~48 ~-20 minecraft:air
+fill ~36 ~38 ~-19 ~82 ~48 ~18 minecraft:air
+fill ~36 ~38 ~19 ~82 ~48 ~58 minecraft:air
 fill ~-60 ~49 ~-54 ~-30 ~59 ~-20 minecraft:air
 fill ~-60 ~49 ~-19 ~-30 ~59 ~18 minecraft:air
 fill ~-60 ~49 ~19 ~-30 ~59 ~58 minecraft:air
@@ -68,9 +68,9 @@ fill ~-29 ~49 ~19 ~0 ~59 ~58 minecraft:air
 fill ~1 ~49 ~-54 ~35 ~59 ~-20 minecraft:air
 fill ~1 ~49 ~-19 ~35 ~59 ~18 minecraft:air
 fill ~1 ~49 ~19 ~35 ~59 ~58 minecraft:air
-fill ~36 ~49 ~-54 ~70 ~59 ~-20 minecraft:air
-fill ~36 ~49 ~-19 ~70 ~59 ~18 minecraft:air
-fill ~36 ~49 ~19 ~70 ~59 ~58 minecraft:air
+fill ~36 ~49 ~-54 ~82 ~59 ~-20 minecraft:air
+fill ~36 ~49 ~-19 ~82 ~59 ~18 minecraft:air
+fill ~36 ~49 ~19 ~82 ~59 ~58 minecraft:air
 fill ~-60 ~60 ~-54 ~-30 ~68 ~-20 minecraft:air
 fill ~-60 ~60 ~-19 ~-30 ~68 ~18 minecraft:air
 fill ~-60 ~60 ~19 ~-30 ~68 ~58 minecraft:air
@@ -80,9 +80,9 @@ fill ~-29 ~60 ~19 ~0 ~68 ~58 minecraft:air
 fill ~1 ~60 ~-54 ~35 ~68 ~-20 minecraft:air
 fill ~1 ~60 ~-19 ~35 ~68 ~18 minecraft:air
 fill ~1 ~60 ~19 ~35 ~68 ~58 minecraft:air
-fill ~36 ~60 ~-54 ~70 ~68 ~-20 minecraft:air
-fill ~36 ~60 ~-19 ~70 ~68 ~18 minecraft:air
-fill ~36 ~60 ~19 ~70 ~68 ~58 minecraft:air
+fill ~36 ~60 ~-54 ~82 ~68 ~-20 minecraft:air
+fill ~36 ~60 ~-19 ~82 ~68 ~18 minecraft:air
+fill ~36 ~60 ~19 ~82 ~68 ~58 minecraft:air
 kill @e[type=minecraft:marker,tag=if_buu_origin]
 kill @e[type=minecraft:text_display,tag=if_buu_label]
-tellraw @a {"text":"[IF-BUU 1:1 v3.0] Cleared building & campus zone.","color":"yellow"}
+tellraw @a {"text":"[IF-BUU 1:1 v4.0] Cleared building & campus zone.","color":"yellow"}
