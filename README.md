@@ -1,196 +1,152 @@
 <div align="center">
-
-# 🏛️ IF-BUU 1:1 Craft
-
-**Walk through a real 11-storey university building — block by block.**
-
-A 1:1 scale Minecraft model of the Faculty of Informatics, Burapha University (BUU), Thailand,
-generated entirely from Python, and built for **BUU Open House & Innovation Hub 2026**.
-
-[English](README.md) | [ภาษาไทย](README.th.md)
-
-[![Minecraft](https://img.shields.io/badge/Minecraft%20Java-1.21.11-4E9A06?style=for-the-badge&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
-[![PaperMC](https://img.shields.io/badge/Server-PaperMC-2B7DE9?style=for-the-badge)](https://papermc.io/)
-[![BlueMap](https://img.shields.io/badge/3D%20Web%20Map-BlueMap-00B4D8?style=for-the-badge)](https://github.com/BlueMap-Minecraft/BlueMap)
-[![Scale](https://img.shields.io/badge/Scale-1%20block%20%3D%201%20m-F59E0B?style=for-the-badge)](#-the-building-in-numbers)
-[![Release](https://img.shields.io/badge/Release-v4.0.0-7C3AED?style=for-the-badge)](#-whats-new-in-v40)
-[![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](LICENSE)
-
-<br/>
-
-<img src="docs/images/v4-model-ne.png" alt="Voxel render of the IF-BUU building v4.0 seen from the north-east" width="820"/>
-
-*v4.0 rendered from the datapack's own block commands (offline review model, north-east view).*
-
+  <a href="https://www.informatics.buu.ac.th/?page_id=133">
+    <img src="docs/images/buu-informatics-logo.png" alt="Burapha University and Faculty of Informatics logos" width="170">
+  </a>
+  <h1>IF-BUU 1:1 Craft</h1>
+  <p>A Minecraft recreation of the Faculty of Informatics, Burapha University<br>Bang Saen, Chon Buri, Thailand</p>
+  <p><a href="README.th.md">ภาษาไทย</a> · <a href="#explore-in-3d">Explore in 3D</a> · <a href="#windows-setup-from-scratch">Windows setup</a> · <a href="#floor-guide">Floor guide</a></p>
+  <img src="docs/images/readme-campus.png" alt="Northeast view of the Minecraft model showing the tower, curved entrance canopy, and Fueang Fa Road" width="960">
+  <p><strong>1 block ≈ 1 metre</strong> &nbsp;·&nbsp; <strong>51 × 36 m footprint</strong> &nbsp;·&nbsp; <strong>11 floors + basement</strong> &nbsp;·&nbsp; <strong>84 rooms</strong></p>
 </div>
 
----
+## Explore in 3D
 
-## ✨ What you can do
+[Download the project ZIP](https://github.com/ffe111/if-buu-1to1-craft/archive/refs/heads/main.zip), extract it, and open [docs/model-review.html](docs/model-review.html) from the extracted folder in your browser. Drag to orbit, scroll to zoom, or select a floor to look inside. It works offline with just a browser.
 
-* 🚶 **Walk in from the street**, up the front steps, under the curved canopy and into the lobby.
-* 🛗 **Ride the lift** from the basement to 11F — no operator rights needed.
-* 🚪 **Find 84 rooms** with their real room numbers: computer labs, lecture halls, the library, research labs and the 280-seat hall.
-* 🔬 **Visit the 7th floor**: DMI Lab, FabLab / Vision Lab and Creative Co-Working.
-* 🧊 **Spin the model in a browser**: download [`docs/model-review.html`](docs/model-review.html) and open it — no Minecraft, no server.
-* 🗺️ **Explore it on the web** with BlueMap when you run the server.
+| What you want to do | Start here |
+| --- | --- |
+| Walk through the building on your own | [Java Edition single-player](#java-edition-single-player) |
+| Host a tour for Java and Bedrock players on your network | [Windows setup from scratch](#windows-setup-from-scratch) |
+| Compare the model with the real building | [Architects 110 project photos](https://www.architects110.com/project/lecture-center-administrative-office-faculty-informatics-burapha-university/) · [Faculty 360° tour](https://www.informatics.buu.ac.th/?page_id=6718) · [Faculty drone footage](https://youtu.be/sZNbqHN57PM?t=9) · [Campus location](https://www.google.com/maps/search/?api=1&query=13.281348%2C100.924111) |
 
-## 🆕 What's new in v4.0
+## Windows setup from scratch
 
-The building was **redrawn from scratch**, not patched.
+Use Windows 10 or 11, an internet connection for the first run, and a few GB of free disk space. The launcher allows the server to use up to 4 GB of RAM. If you also run the game on the same PC, leave enough RAM for both. The ZIP path needs no Git. Install [Minecraft](https://www.minecraft.net/en-us/download) separately on the device you'll play on. Browser visitors can use BlueMap without installing the game.
 
-| | v3.x | v4.0 |
-| :--- | :--- | :--- |
-| Footprint (E–W × N–S) | ~49 × 54 blocks, too deep | **51 × 36**, fitted to the column grid and satellite imagery |
-| Floor plans | positioned by eye | 10 plan sheets rectified onto one metric grid (mean error 0.07–0.18 m) |
-| Storey height | 5–7 blocks | about 4.35 m, rounded per floor |
-| Orientation | interior turned 90° | plan top = north on every floor |
-| Surroundings | approximate | one-way loop road, covered drop-off, motorcycle lots, Fueang Fa Road |
-| In-server checks | 13 | **139 / 139 passed** (signs, lift landings, key blocks) |
+### 1. Install Python and Java
 
-## 🏢 Floor guide
+Open **PowerShell** from Start and run these commands one at a time. [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/) may ask you to accept terms or approve an installer prompt.
 
-| Floor | What is there |
-| :---: | :--- |
-| **B1** | Basement car park *(layout unknown, placeholder)* |
-| **1F** | Activity hall, Student Union `IF-109`, control and utility rooms, covered drop-off |
-| **2F** | Library, offices, dean and executive rooms, meeting room `IF-212`, covered terrace |
-| **3F** | Computer labs `IF-3C01`–`3C04`, lecture hall `IF-3M210` |
-| **4F** | Computer labs `IF-4C01`–`4C04`, server room, lecture hall `IF-4M210` |
-| **5F** | Lecture rooms `IF-5T01`–`5T05`, two-storey hall `IF-5M210` |
-| **6F** | Lecture rooms `IF-6T01`–`6T05` |
-| **7F** | ★ DMI Lab, FabLab / Vision Lab, Creative Co-Working, `IF-7T01`, `IF-7T05` |
-| **8F** | CIL, MCI, KST, MADI and ISERL labs, Eastern Software Park |
-| **9F** | Lecturer offices |
-| **10F** | Meeting rooms `IF-10M32`, `10M56`, `10M60` |
-| **11F** | `IF-1109` and the 280-seat multipurpose hall `IF-11M280` |
+~~~powershell
+winget install --exact --id Python.Python.3.14 --source winget
+winget install --exact --id Microsoft.OpenJDK.21 --source winget
+~~~
 
-## 📐 The building in numbers
+If WinGet is unavailable, use the [Python 3.14 Windows installer](https://www.python.org/downloads/windows/) and the [OpenJDK 21 MSI](https://learn.microsoft.com/en-us/java/openjdk/download#openjdk-21). In the Python installer select **Add Python to PATH**, and keep the option to install the Python launcher. In the Java installer enable the **PATH** option if prompted.
 
-| Item | Value | Confidence |
-| :--- | :--- | :--- |
-| Architect / completed | Architects 110, 2017 | Published |
-| Location | `13.281348° N, 100.924111° E`, Chon Buri | Verified |
-| Footprint | 51 × 36 m, three 9 m bays on the east side | Measured from plans and satellite |
-| Storeys | 11 + basement | Published |
-| Storey height | ~4.35 m | **Estimate** (±0.2 m) from drone footage |
-| Floor area | 16,739 m² on 1F–11F (about 17,900 with B1) vs. 18,309 m² published | Close, not forced to match |
-| World axes | `+X` east (Fueang Fa Road), `-Z` north, street surface `y = -1` | — |
+Close PowerShell, open it again, and verify both commands. The setup script works with Python 3.10 or later. Use [Java 21](https://docs.papermc.io/paper/getting-started/#requirements) for Paper 1.21.11.
 
-Sources and confidence for each item: [source inventory](docs/05-source-inventory.th.md) *(Thai)*.
+~~~powershell
+py -3 --version
+java -version
+~~~
 
-## 🛠️ Quick start
+### 2. Download and prepare the server
 
-### Option A — datapack only (single player or your own server)
+1. On GitHub, choose **Code → Download ZIP** from the [main branch](https://github.com/ffe111/if-buu-1to1-craft/tree/main). The current branch includes the Bedrock setup added after the v4.0.0 tag.
+2. In File Explorer, right-click the ZIP and select **Extract All**. Open the extracted folder containing **README.md**, **server**, and **world**.
+3. Click the File Explorer address bar, type **powershell**, and press **Enter**. In the PowerShell window that opens, run the command below.
 
-Tested on Java **1.21.11**. Use a **spare superflat world in Creative mode with cheats on**: the build overwrites blocks around you.
+~~~powershell
+py -3 .\server\setup_server.py
+~~~
 
-1. Copy `world/datapacks/if_buu_1to1/` into your world's `datapacks/` folder and run `/reload`.
-2. Stand on flat ground where the building should go, then run:
-   ```mcfunction
-   /forceload add ~-60 ~-54 ~82 ~58
-   /function if_buu:build_all
-   ```
+Wait for **Setup complete!**. The script downloads Paper, Geyser, Floodgate, ViaVersion, BlueMap, and FastAsyncWorldEdit, then copies the included datapack into the server world folder.
 
-### Option B — full Open House server
+### 3. Accept the EULA and start Paper
 
-Needs Python 3.10+ and Java 21 or newer.
+Read the [Minecraft EULA](https://www.minecraft.net/eula). If you agree, run these commands in the same PowerShell window. Leave the server window open and wait for **Done (…)! For help, type "help"**. Startup can take a few minutes while Paper downloads files and Geyser connects to its network services.
 
-```bash
-git clone https://github.com/ffe111/if-buu-1to1-craft.git
-cd if-buu-1to1-craft
-python server/setup_server.py        # PaperMC, Geyser, Floodgate, ViaVersion, BlueMap, FAWE + datapack
-```
+~~~powershell
+Set-Content -LiteralPath .\server\eula.txt -Value 'eula=true' -Encoding ascii
+.\server\start_server.bat
+~~~
 
-Create `server/eula.txt` containing `eula=true` (after reading the [Minecraft EULA](https://www.minecraft.net/eula)), start `server/start_server.bat`, then type in the console:
+### 4. Build the campus once
 
-```mcfunction
+In the **Paper server console**, enter the following lines one at a time without a leading slash. After `forceload add`, wait a few seconds for the chunks to load. The build writes over the site, so use the fresh flat world created by this guide.
+
+~~~mcfunction
 forceload add -64 -56 84 60
 execute positioned 0 0 0 run function if_buu:build_all
 setworldspawn 31 0 5
-```
+save-all
+~~~
 
-| Join from | Address |
-| :--- | :--- |
-| Java Edition 1.21.11 | `<server-ip>:25565` |
-| Web browser (BlueMap) | `http://<server-ip>:8100` |
-| Bedrock (phone / tablet) | `<server-ip>`, port `19132` — sign in with a Microsoft account; no Java account needed |
+Players spawn by the entrance. For later sessions, open **server/start_server.bat** and keep the console open. To shut down and save, type `stop` in the server console.
 
-For BlueMap, set `accept-download: true` in `server/plugins/BlueMap/core.conf`, then run `bluemap reload`.
+### 5. Join the tour
 
-### 🛗 Lift commands
+| From | On the server PC | From another device on the same network |
+| --- | --- | --- |
+| **Java Edition 1.21.11** | server address `localhost:25565` | server IPv4 address with port `25565` (TCP) |
+| **Bedrock Edition** | `127.0.0.1`, port `19132` if playing on the host | server IPv4 address, port `19132` (TCP and UDP) |
+| **BlueMap in a browser** | [http://localhost:8100](http://localhost:8100) after enabling BlueMap | HTTP on the server IPv4 address, port `8100` (TCP) |
 
-```mcfunction
-/trigger if_floor set 7     # 1–11 = floor, 99 = basement
-```
+- **Java Edition.** In Minecraft Launcher, open **Minecraft: Java Edition → Installations → New installation**, pick **release 1.21.11**, and launch it. In the game, use **Multiplayer → Direct Connection**. See the [official version guide](https://help.minecraft.net/hc/en-us/articles/360034754852-Changing-game-versions-).
+- **Bedrock.** Sign in with the Microsoft account you use for Bedrock, then choose **Play → Servers → Add Server**. Floodgate handles sign-in for Bedrock players. Check your build against [Geyser's supported versions](https://geysermc.org/wiki/geyser/supported-versions/). A simulated client joined and used the lift over RakNet. NetherNet has been checked at startup. A physical phone or tablet still needs an end-to-end test.
+- **BlueMap.** After the first launch, open **server/plugins/BlueMap/core.conf**, read the comments, and change **accept-download: false** to **accept-download: true**. Save, type `bluemap reload` in the Paper console, and wait for the first render. See the [BlueMap installation guide](https://bluemap.bluecolored.de/wiki/getting-started/Installation.html).
 
-An operator can send everyone a clickable floor menu: `/execute as @a run function if_buu:elevator_menu`
+For a device on the same network, run `ipconfig` in a separate PowerShell window on the server PC. Use the **IPv4 Address** of the active Wi-Fi or Ethernet adapter. If Windows Firewall prompts, allow Java on your trusted **Private** network.
 
-## ⚙️ How it is built
+<details>
+<summary>Fix common setup problems</summary>
 
-```
-fire-escape plans ─┐
-satellite imagery ─┼─► rectify_plans.py ─► building.py ─► generate_datapack.py ─► Minecraft datapack
-photos & 360° tour ┘                            │
-                                                └─► preview_model.py ─► offline 3D review page
-```
+| Symptom | What to check |
+| --- | --- |
+| `py` or `java` is missing | Reopen PowerShell after installing. If you installed Python with PATH but without the launcher, use `python --version` and `python .\server\setup_server.py`. |
+| `can't open file` or `paper.jar was not found` | Open PowerShell in the extracted project folder, then run step 2 and wait for **Setup complete!**. |
+| Startup stops at Geyser for several minutes | Check `server/logs/latest.log` and the server PC's internet connection. See the [Geyser setup guide](https://geysermc.org/wiki/geyser/setup/?host=self&platform=paper). |
+| EULA error | Check that **server/eula.txt** contains `eula=true`. The PowerShell command in step 3 writes the correct filename. |
+| `Unknown function if_buu:build_all` | Type `datapack list enabled` in the server console and look for `file/if_buu_1to1`. If missing on this fresh setup, stop the server and rerun step 2. |
+| Another device cannot connect | Keep the console open, use the host's current IPv4 address, and check that both devices share a LAN. For Bedrock, check both TCP and UDP on port 19132. See the [Geyser connection guide](https://geysermc.org/wiki/geyser/setup/?host=self&platform=paper). |
+| BlueMap opens before the building appears | Confirm **accept-download: true**, run `bluemap reload`, and give the renderer time. Refresh the page afterward. |
 
-Every block comes from code, so a wrong wall is a one-line fix followed by a rebuild.
+</details>
 
-```text
-├── scripts/
-│   ├── building.py               # The building, drawn in metres on the column grid
-│   ├── generate_datapack.py      # Site, campus, lift and datapack writer
-│   ├── rectify_plans.py          # Warps plan photos onto the metric grid
-│   ├── preview_model.py          # Builds docs/model-review.html
-│   └── ...                       # Reference download / OSM helpers
-├── world/datapacks/if_buu_1to1/  # Ready-to-use datapack
-├── server/                       # Setup script, config example, automated test
-├── docs/                         # Plan, block spec, floor directory, registration, sources
-└── data/building_spec.json       # Machine-readable dimensions
-```
+## Java Edition single-player
 
-Run the in-server test (starts and stops its own server, so stop yours first):
+1. Create a **new** Java 1.21.11 **Creative** world with commands enabled and **Generate Structures** off. Choose **World → Superflat → Customize → Presets**, paste this preset, and apply it.
 
-```bash
-python server/test_server.py
-```
+   ~~~text
+   minecraft:bedrock,58*minecraft:stone,4*minecraft:dirt,minecraft:grass_block;minecraft:plains
+   ~~~
 
-## 🚧 Known limits
+2. After creating the world, return to the title menu. In the world list choose **Edit → Open World Folder**. Copy the whole [if_buu_1to1](world/datapacks/if_buu_1to1) folder from the download into that world's **datapacks** folder. Inside **datapacks/if_buu_1to1**, you should see **pack.mcmeta** and **data**.
+3. Reopen the world and enter these commands in **game chat**. Wait a few seconds after the third command. Use this only in the new world because the build replaces blocks.
 
-Help is welcome — each of these needs real-world information:
+   ~~~mcfunction
+   /reload
+   /tp @s 31 0 5
+   /forceload add -64 -56 84 60
+   /execute positioned 0 0 0 run function if_buu:build_all
+   ~~~
 
-- [ ] **Basement:** no floor plan, and the car ramp is not modelled because its position is unknown.
-- [ ] **9F:** room sizes come from a schematic, not a scaled plan.
-- [ ] **DMI Lab room number:** placed in `IF-7T04` for now.
-- [ ] **Storey heights:** waiting for as-built drawings or an on-site measurement.
-- [ ] **West façade:** based on oblique satellite imagery only.
-- [ ] **Real Bedrock devices:** joining and the lift are tested with a simulated client on the local machine; a phone or tablet with a Microsoft sign-in has not been tried yet.
-- [ ] **Open House extras:** NPC guides and quiz stations.
+## Floor guide
 
-## 🎉 BUU Open House & Innovation Hub 2026
+![Cutaway render of level 7 showing the classrooms, lift lobby and labs](docs/images/readme-floor-07.png)
 
-> *"Informatics – A Place Fostering Your Creative Innovations"*
+*Level 7 cutaway rendered from the same blocks used in the game.*
 
-* 📅 **20–21 November 2026**, 09:00–16:30 (GMT+7)
-* 📍 Thamrong Buasri Hall and the **7th floor of the Faculty of Informatics, BUU**
-* 🔬 AI Vision in Action · Robot Arm Controls *(Vision Lab)* · AI/AR/VR Testing · Industry 5.0 Demo *(DMI Lab)*
-* 🌐 [informatics.buu.ac.th](https://informatics.buu.ac.th)
+In game chat, type `/trigger if_floor set 7` to visit level 7. Use **1–11** for the above-ground floors or **99** for B1. On a server, an operator can send a clickable menu by running `execute as @a run function if_buu:elevator_menu` in the console.
 
-## 🙏 Sources and credits
+| Levels | Places to visit |
+| --- | --- |
+| B1 | Basement parking area |
+| 1–2 | Entrance canopy, activity hall, Student Union, library and offices |
+| 3–6 | Computer labs, classrooms and lecture halls |
+| 7 | DMI Lab, FabLab / Vision Lab and Creative Co-Working |
+| 8–9 | Research labs, Eastern Software Park and lecturers' offices |
+| 10–11 | Meeting rooms and the 280-seat multipurpose hall |
 
-* [Architects 110 project page](https://www.architects110.com/project/lecture-center-administrative-office-faculty-informatics-burapha-university/) — design and photography
-* [Informatics 360 VR Tour](https://www.informatics.buu.ac.th/?page_id=6718) and public faculty documents
-* [Faculty video with drone footage](https://youtu.be/sZNbqHN57PM)
-* Esri World Imagery (incl. Wayback) and Google Open Buildings
-* [PaperMC](https://papermc.io/), [GeyserMC](https://geysermc.org/), [BlueMap](https://github.com/BlueMap-Minecraft/BlueMap), [FastAsyncWorldEdit](https://github.com/IntellectualSites/FastAsyncWorldEdit)
+[Room-by-room directory](docs/03-floor-directory.md) · [Plan measurements and how they were aligned](docs/04-plan-registration.th.md)
 
-The MIT license covers this repository's code and model. Third-party photos and documents belong to their owners and are not redistributed here.
+## About the model
 
----
+The model was built for **BUU Open House & Innovation Hub 2026**. Version 4 uses a 51 × 36 m footprint based on the column grid and satellite imagery. The typical storey height of about 4.35 m is an estimate. B1 has a placeholder layout, floor 9 follows a schematic, and DMI Lab is placed in IF-7T04 pending confirmation of its room number.
 
-<div align="center">
+- [Architecture and block specification](docs/02-architectural-spec.md)
+- [Source inventory and measurement confidence](docs/05-source-inventory.th.md)
+- [Python building model](scripts/building.py), [datapack generator](scripts/generate_datapack.py), and [server maintenance notes](server/README.md)
 
-⭐ **Like the idea of rebuilding your own campus in blocks? Star the repo and make it yours.**
-
-</div>
+The exterior and cutaway above are renders of the project's generated blocks. Burapha University and Faculty of Informatics branding comes from the [faculty's official marks page](https://www.informatics.buu.ac.th/?page_id=133). See [BUU's usage guidance](https://www.buu.ac.th/en/buuasset/). The [MIT license](LICENSE) covers the project code and model. The faculty and university retain rights to their branding.

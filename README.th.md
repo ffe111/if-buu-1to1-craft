@@ -1,197 +1,152 @@
 <div align="center">
-
-# 🏛️ IF-BUU 1:1 Craft
-
-**เดินสำรวจอาคารมหาวิทยาลัยจริง 11 ชั้น ทีละบล็อก**
-
-โมเดล Minecraft สเกล 1:1 ของอาคารคณะวิทยาการสารสนเทศ มหาวิทยาลัยบูรพา (BUU)
-สร้างด้วยโค้ด Python ทั้งหลัง สำหรับงาน **BUU Open House & Innovation Hub 2026**
-
-[English](README.md) | [ภาษาไทย](README.th.md)
-
-[![Minecraft](https://img.shields.io/badge/Minecraft%20Java-1.21.11-4E9A06?style=for-the-badge&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
-[![PaperMC](https://img.shields.io/badge/Server-PaperMC-2B7DE9?style=for-the-badge)](https://papermc.io/)
-[![BlueMap](https://img.shields.io/badge/3D%20Web%20Map-BlueMap-00B4D8?style=for-the-badge)](https://github.com/BlueMap-Minecraft/BlueMap)
-[![Scale](https://img.shields.io/badge/Scale-1%20block%20%3D%201%20m-F59E0B?style=for-the-badge)](#-ตัวเลขของอาคาร)
-[![Release](https://img.shields.io/badge/Release-v4.0.0-7C3AED?style=for-the-badge)](#-มีอะไรใหม่ใน-v40)
-[![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](LICENSE)
-
-<br/>
-
-<img src="docs/images/v4-model-ne.png" alt="ภาพเรนเดอร์อาคาร IF-BUU v4.0 มองจากทิศตะวันออกเฉียงเหนือ" width="820"/>
-
-*v4.0 เรนเดอร์จากคำสั่งวางบล็อกของ datapack โดยตรง (โมเดลตรวจแบบออฟไลน์ มุมตะวันออกเฉียงเหนือ)*
-
+  <a href="https://www.informatics.buu.ac.th/?page_id=133">
+    <img src="docs/images/buu-informatics-logo.png" alt="ตราสัญลักษณ์มหาวิทยาลัยบูรพาและคณะวิทยาการสารสนเทศ" width="170">
+  </a>
+  <h1>IF-BUU 1:1 Craft</h1>
+  <p>อาคารคณะวิทยาการสารสนเทศ มหาวิทยาลัยบูรพา ใน Minecraft<br>บางแสน จังหวัดชลบุรี</p>
+  <p><a href="README.md">English</a> · <a href="#ดูโมเดล-3-มิติ">ดูโมเดล 3 มิติ</a> · <a href="#ติดตั้งบน-windows-ตั้งแต่ต้น">วิธีติดตั้งบน Windows</a> · <a href="#เที่ยวแต่ละชั้น">เที่ยวแต่ละชั้น</a></p>
+  <img src="docs/images/readme-campus.png" alt="โมเดล Minecraft มุมตะวันออกเฉียงเหนือ เห็นหอสูง หลังคาโค้งทางเข้า และถนนเฟื้องฟ้า" width="960">
+  <p><strong>1 บล็อก ≈ 1 เมตร</strong> &nbsp;·&nbsp; <strong>ฐาน 51 × 36 ม.</strong> &nbsp;·&nbsp; <strong>11 ชั้นและชั้นใต้ดิน</strong> &nbsp;·&nbsp; <strong>84 ห้อง</strong></p>
 </div>
 
----
+## ดูโมเดล 3 มิติ
 
-## ✨ ทำอะไรได้บ้าง
+[ดาวน์โหลดโปรเจกต์เป็น ZIP](https://github.com/ffe111/if-buu-1to1-craft/archive/refs/heads/main.zip) แล้วแตกไฟล์ เปิด [docs/model-review.html](docs/model-review.html) จากโฟลเดอร์ที่แตกไว้ด้วยเบราว์เซอร์ ลากเพื่อหมุน เลื่อนล้อเพื่อซูม หรือเลือกชั้นเพื่อดูผังด้านใน เปิดแบบออฟไลน์ได้ด้วยเบราว์เซอร์อย่างเดียว
 
-* 🚶 **เดินเข้าจากถนน** ขึ้นบันไดหน้า ลอดหลังคาโค้ง เข้าสู่โถงอาคาร
-* 🛗 **ขึ้นลิฟต์** จากชั้นใต้ดินถึงชั้น 11 โดยไม่ต้องมีสิทธิ์ผู้ดูแล
-* 🚪 **ตามหาห้อง 84 ห้อง** พร้อมเลขห้องจริง ทั้งห้องคอมพิวเตอร์ ห้องบรรยาย ห้องสมุด ห้องวิจัย และห้องโถง 280 ที่นั่ง
-* 🔬 **แวะชั้น 7** DMI Lab, FabLab / Vision Lab และ Creative Co-Working
-* 🧊 **หมุนดูโมเดลในเบราว์เซอร์:** ดาวน์โหลด [`docs/model-review.html`](docs/model-review.html) แล้วเปิดได้เลย ไม่ต้องมี Minecraft หรือเซิร์ฟเวอร์
-* 🗺️ **ดูผ่านเว็บ** ด้วย BlueMap เมื่อรันเซิร์ฟเวอร์
+| อยากทำอะไร | เริ่มตรงนี้ |
+| --- | --- |
+| เดินสำรวจอาคารคนเดียว | [เล่นคนเดียวบน Java Edition](#เล่นคนเดียวบน-java-edition) |
+| เปิดโลกให้เพื่อนเล่นบน Java และ Bedrock ในเครือข่ายเดียวกัน | [ติดตั้งบน Windows ตั้งแต่ต้น](#ติดตั้งบน-windows-ตั้งแต่ต้น) |
+| เทียบโมเดลกับอาคารจริง | [ภาพอาคารจาก Architects 110](https://www.architects110.com/project/lecture-center-administrative-office-faculty-informatics-burapha-university/) · [ชมอาคารจริงแบบ 360°](https://www.informatics.buu.ac.th/?page_id=6718) · [ภาพโดรนของคณะ](https://youtu.be/sZNbqHN57PM?t=9) · [พิกัดบนแผนที่](https://www.google.com/maps/search/?api=1&query=13.281348%2C100.924111) |
 
-## 🆕 มีอะไรใหม่ใน v4.0
+## ติดตั้งบน Windows ตั้งแต่ต้น
 
-รอบนี้**วางผังใหม่ทั้งหลัง** ไม่ได้แก้ต่อจากของเดิม
+ใช้ Windows 10 หรือ 11 มีอินเทอร์เน็ตสำหรับการรันครั้งแรก และพื้นที่ว่างบนดิสก์อย่างน้อยสองสาม GB ตัวเปิดเซิร์ฟเวอร์ให้ Java ใช้ RAM ได้สูงสุด 4 GB ถ้าเปิดเกมบนเครื่องเดียวกันให้เผื่อ RAM สำหรับเกมด้วย วิธีดาวน์โหลด ZIP ใช้ได้โดยไม่ต้องลง Git ส่วนเครื่องที่จะเข้าเล่นให้ติดตั้ง [Minecraft](https://www.minecraft.net/en-us/download) แยก ผู้เข้าชมผ่าน BlueMap ใช้แค่เว็บเบราว์เซอร์ได้
 
-| | v3.x | v4.0 |
-| :--- | :--- | :--- |
-| ฐานอาคาร (ตะวันออก–ตก × เหนือ–ใต้) | ราว 49 × 54 บล็อก ลึกเกินจริง | **51 × 36** อ้างอิงกริดเสาและภาพดาวเทียม |
-| แปลนแต่ละชั้น | วางด้วยการกะ | ดัดแปลน 10 แผ่นลงกริดเมตรเดียวกัน (คลาดเคลื่อนเฉลี่ย 0.07–0.18 ม.) |
-| ความสูงชั้น | 5–7 บล็อก | ราว 4.35 ม. ปัดเป็นบล็อกรายชั้น |
-| ทิศ | ภายในหันผิด 90° | ด้านบนของแปลนเป็นทิศเหนือทุกชั้น |
-| รอบอาคาร | ประมาณ | ถนนทางเดียววนรอบตึก จุดจอดส่งใต้ตึก ลานมอเตอร์ไซค์ ถนนเฟื้องฟ้า |
-| การตรวจในเซิร์ฟเวอร์ | 13 ข้อ | **ผ่าน 139 / 139** (ป้ายห้อง จุดวาร์ปลิฟต์ บล็อกสำคัญ) |
+### 1. ลง Python และ Java
 
-## 🏢 แต่ละชั้นมีอะไร
+เปิด **PowerShell** จากเมนู Start แล้วรันทีละบรรทัด [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/) อาจขอให้ยอมรับเงื่อนไขหรือยืนยันการติดตั้ง
 
-| ชั้น | พื้นที่และห้อง |
-| :---: | :--- |
-| **B1** | ลานจอดรถใต้ดิน *(ยังไม่มีผัง เป็นพื้นที่จำลองไว้ก่อน)* |
-| **1F** | โถงกิจกรรม สโมสรนิสิต `IF-109` ห้องควบคุมและห้องเครื่อง จุดจอดส่งใต้ตึก |
-| **2F** | ห้องสมุด สำนักงาน ห้องคณบดีและผู้บริหาร ห้องประชุม `IF-212` ระเบียงมีหลังคา |
-| **3F** | ห้องคอมพิวเตอร์ `IF-3C01`–`3C04` ห้องบรรยาย `IF-3M210` |
-| **4F** | ห้องคอมพิวเตอร์ `IF-4C01`–`4C04` ห้องแม่ข่าย ห้องบรรยาย `IF-4M210` |
-| **5F** | ห้องเรียน `IF-5T01`–`5T05` ห้องบรรยายสูง 2 ชั้น `IF-5M210` |
-| **6F** | ห้องเรียน `IF-6T01`–`6T05` |
-| **7F** | ★ DMI Lab, FabLab / Vision Lab, Creative Co-Working, `IF-7T01`, `IF-7T05` |
-| **8F** | ห้องวิจัย CIL, MCI, KST, MADI, ISERL และ Eastern Software Park |
-| **9F** | ห้องพักอาจารย์ |
-| **10F** | ห้องประชุม `IF-10M32`, `10M56`, `10M60` |
-| **11F** | `IF-1109` และห้องอเนกประสงค์ 280 ที่นั่ง `IF-11M280` |
+~~~powershell
+winget install --exact --id Python.Python.3.14 --source winget
+winget install --exact --id Microsoft.OpenJDK.21 --source winget
+~~~
 
-## 📐 ตัวเลขของอาคาร
+ถ้าใช้ WinGet ไม่ได้ ให้ดาวน์โหลด [ตัวติดตั้ง Python 3.14 สำหรับ Windows](https://www.python.org/downloads/windows/) และ [ตัวติดตั้ง OpenJDK 21 แบบ MSI](https://learn.microsoft.com/en-us/java/openjdk/download#openjdk-21) ตอนลง Python ให้เลือก **Add Python to PATH** และคงตัวเลือกติดตั้ง Python Launcher ไว้ หากตัวติดตั้ง Java มีตัวเลือก **PATH** ให้เปิดใช้งานด้วย
 
-| รายการ | ค่า | ความเชื่อถือ |
-| :--- | :--- | :--- |
-| ผู้ออกแบบ / สร้างเสร็จ | Architects 110, พ.ศ. 2560 | ข้อมูลเผยแพร่ |
-| พิกัด | `13.281348° N, 100.924111° E` จ.ชลบุรี | ตรวจสอบแล้ว |
-| ฐานอาคาร | 51 × 36 ม. ฝั่งตะวันออกมีช่วงเสา 9 ม. สามช่วง | วัดจากแปลนและภาพดาวเทียม |
-| จำนวนชั้น | 11 ชั้น + ชั้นใต้ดิน | ข้อมูลเผยแพร่ |
-| ความสูงชั้น | ราว 4.35 ม. | **ค่าประมาณ** (±0.2 ม.) จากคลิปโดรน |
-| พื้นที่ | ชั้น 1–11 = 16,739 ตร.ม. (รวม B1 ราว 17,900) เทียบกับ 18,309 ตร.ม. ที่เผยแพร่ | ใกล้เคียง ไม่ได้บังคับให้ตรง |
-| แกนในเกม | `+X` ตะวันออก (ถนนเฟื้องฟ้า), `-Z` เหนือ, ผิวถนน `y = -1` | — |
+ปิด PowerShell แล้วเปิดใหม่ จากนั้นตรวจให้ทั้งสองคำสั่งแสดงเวอร์ชัน สคริปต์ใช้ Python 3.10 ขึ้นไป คู่มือนี้ใช้ [Java 21](https://docs.papermc.io/paper/getting-started/#requirements) สำหรับ Paper 1.21.11
 
-แหล่งที่มาและความน่าเชื่อถือของแต่ละข้อ: [บัญชีข้อมูลอาคาร](docs/05-source-inventory.th.md)
+~~~powershell
+py -3 --version
+java -version
+~~~
 
-## 🛠️ วิธีเริ่มใช้งาน
+### 2. ดาวน์โหลดและเตรียมเซิร์ฟเวอร์
 
-### แบบที่ 1 — ใช้แค่ Datapack (เล่นคนเดียวหรือเซิร์ฟเวอร์ของตัวเอง)
+1. ที่ GitHub กด **Code → Download ZIP** จาก [สาขา main](https://github.com/ffe111/if-buu-1to1-craft/tree/main) ซึ่งมีการตั้งค่า Bedrock ที่เพิ่มหลัง tag v4.0.0
+2. ใน File Explorer ให้คลิกขวาที่ ZIP แล้วเลือก **Extract All** เปิดโฟลเดอร์ที่แตกออกมาจนเห็น **README.md**, **server** และ **world**
+3. คลิกแถบที่อยู่ของ File Explorer พิมพ์ **powershell** แล้วกด **Enter** จากนั้นรันคำสั่งด้านล่างในหน้าต่าง PowerShell ที่เปิดขึ้นมา
 
-ทดสอบบน Java **1.21.11** ให้ใช้**โลก Superflat สำรองในโหมด Creative ที่เปิดสูตรโกง** เพราะการสร้างจะเขียนทับบล็อกรอบตัว
+~~~powershell
+py -3 .\server\setup_server.py
+~~~
 
-1. คัดลอก `world/datapacks/if_buu_1to1/` ไปไว้ในโฟลเดอร์ `datapacks/` ของโลก แล้วพิมพ์ `/reload`
-2. ยืนบนพื้นราบตรงที่ต้องการสร้าง แล้วพิมพ์
-   ```mcfunction
-   /forceload add ~-60 ~-54 ~82 ~58
-   /function if_buu:build_all
-   ```
+รอจนขึ้น **Setup complete!** สคริปต์จะดาวน์โหลด Paper, Geyser, Floodgate, ViaVersion, BlueMap และ FastAsyncWorldEdit แล้วคัดลอก datapack ของโครงการเข้าโฟลเดอร์โลก
 
-### แบบที่ 2 — เซิร์ฟเวอร์ Open House เต็มรูปแบบ
+### 3. อ่าน EULA แล้วเปิด Paper
 
-ต้องมี Python 3.10 ขึ้นไป และ Java 21 ขึ้นไป
+อ่าน [Minecraft EULA](https://www.minecraft.net/eula) หากยอมรับเงื่อนไข ให้รันสองบรรทัดนี้ใน PowerShell หน้าต่างเดิม เปิดหน้าต่างเซิร์ฟเวอร์ไว้แล้วรอจนขึ้น **Done (…)! For help, type "help"** การเริ่มต้นอาจใช้เวลาสองสามนาทีระหว่าง Paper ดาวน์โหลดไฟล์และ Geyser เชื่อมต่อบริการเครือข่าย
 
-```bash
-git clone https://github.com/ffe111/if-buu-1to1-craft.git
-cd if-buu-1to1-craft
-python server/setup_server.py        # PaperMC, Geyser, Floodgate, ViaVersion, BlueMap, FAWE + datapack
-```
+~~~powershell
+Set-Content -LiteralPath .\server\eula.txt -Value 'eula=true' -Encoding ascii
+.\server\start_server.bat
+~~~
 
-สร้างไฟล์ `server/eula.txt` ใส่ข้อความ `eula=true` (หลังอ่าน [Minecraft EULA](https://www.minecraft.net/eula)) เปิด `server/start_server.bat` แล้วพิมพ์ใน Console
+### 4. สร้างอาคารครั้งแรก
 
-```mcfunction
+พิมพ์คำสั่งต่อไปนี้ทีละบรรทัดใน **หน้าต่างเซิร์ฟเวอร์ Paper** โดยไม่ต้องใส่ `/` หน้าคำสั่ง หลัง `forceload add` ให้รอสักครู่ให้เกมโหลดพื้นที่ก่อน คำสั่งสร้างจะเขียนทับบล็อกในบริเวณอาคาร ให้ใช้กับโลกพื้นราบใหม่ที่สร้างตามคู่มือนี้
+
+~~~mcfunction
 forceload add -64 -56 84 60
 execute positioned 0 0 0 run function if_buu:build_all
 setworldspawn 31 0 5
-```
+save-all
+~~~
 
-| เข้าจาก | ที่อยู่ |
-| :--- | :--- |
-| Java Edition 1.21.11 | `<IP เซิร์ฟเวอร์>:25565` |
-| เว็บเบราว์เซอร์ (BlueMap) | `http://<IP เซิร์ฟเวอร์>:8100` |
-| Bedrock (มือถือ / แท็บเล็ต) | `<IP เซิร์ฟเวอร์>` พอร์ต `19132` — ล็อกอินด้วยบัญชี Microsoft ไม่ต้องมีบัญชี Java |
+ผู้เล่นจะเกิดใกล้ทางเข้า รอบถัดไปเปิด **server/start_server.bat** ได้เลย เมื่อเลิกเล่นให้พิมพ์ `stop` ในหน้าต่างเซิร์ฟเวอร์เพื่อบันทึกโลกและปิดเซิร์ฟเวอร์
 
-สำหรับ BlueMap ให้ตั้ง `accept-download: true` ใน `server/plugins/BlueMap/core.conf` แล้วพิมพ์ `bluemap reload`
+### 5. เข้าเดินชม
 
-### 🛗 คำสั่งลิฟต์
+| ช่องทาง | เข้าเครื่องเดียวกับเซิร์ฟเวอร์ | เข้าจากเครื่องอื่นในเครือข่ายเดียวกัน |
+| --- | --- | --- |
+| **Java Edition 1.21.11** | ที่อยู่ `localhost:25565` | IPv4 ของเครื่องเซิร์ฟเวอร์ พอร์ต `25565` (TCP) |
+| **Bedrock Edition** | `127.0.0.1` พอร์ต `19132` หากเล่นบนเครื่องเซิร์ฟเวอร์ | IPv4 ของเครื่องเซิร์ฟเวอร์ พอร์ต `19132` (TCP และ UDP) |
+| **BlueMap ผ่านเบราว์เซอร์** | [http://localhost:8100](http://localhost:8100) หลังเปิด BlueMap | ใช้ HTTP ไปยัง IPv4 ของเครื่องเซิร์ฟเวอร์ พอร์ต `8100` (TCP) |
 
-```mcfunction
-/trigger if_floor set 7     # 1–11 = ชั้น, 99 = ชั้นใต้ดิน
-```
+- **Java Edition** ใน Minecraft Launcher เลือก **Minecraft: Java Edition → Installations → New installation** เลือกรุ่น **release 1.21.11** แล้วเข้าเกมผ่าน **Multiplayer → Direct Connection** ดู [คู่มือเลือกรุ่นของ Minecraft](https://help.minecraft.net/hc/en-us/articles/360034754852-Changing-game-versions-)
+- **Bedrock** เข้าสู่ระบบด้วยบัญชี Microsoft ที่ใช้เล่น Bedrock แล้วเลือก **Play → Servers → Add Server** เซิร์ฟเวอร์ใช้ Floodgate รับบัญชี Bedrock ตรวจรุ่นเกมได้จาก [รายการรุ่นที่ Geyser รองรับ](https://geysermc.org/wiki/geyser/supported-versions/) ตัวเล่นจำลองเคยเข้าโลกและใช้ลิฟต์ผ่าน RakNet แล้ว ส่วน NetherNet ตรวจแล้วว่าเปิดรับการเชื่อมต่อ ยังรอทดสอบเข้าเล่นจากมือถือหรือแท็บเล็ตจริง
+- **BlueMap** หลังเปิดเซิร์ฟเวอร์ครั้งแรก ให้เปิด **server/plugins/BlueMap/core.conf** อ่านคำอธิบายในไฟล์ แล้วเปลี่ยน **accept-download: false** เป็น **accept-download: true** บันทึกไฟล์ พิมพ์ `bluemap reload` ในหน้าต่างเซิร์ฟเวอร์ แล้วรอให้เรนเดอร์แผนที่ ดู [คู่มือติดตั้ง BlueMap](https://bluemap.bluecolored.de/wiki/getting-started/Installation.html)
 
-ผู้ดูแลส่งเมนูเลือกชั้นแบบกดได้ให้ทุกคนด้วย `/execute as @a run function if_buu:elevator_menu`
+ถ้าเข้าจากอีกเครื่องในเครือข่ายเดียวกัน ให้เปิด PowerShell อีกหน้าต่างบนเครื่องเซิร์ฟเวอร์แล้วรัน `ipconfig` ใช้ค่า **IPv4 Address** ของ Wi-Fi หรือ Ethernet ที่เชื่อมต่ออยู่ หาก Windows Firewall ถามสิทธิ์ ให้อนุญาต Java บนเครือข่าย **Private** ที่คุณไว้ใจ
 
-## ⚙️ สร้างขึ้นมาอย่างไร
+<details>
+<summary>แก้ปัญหาที่พบบ่อย</summary>
 
-```
-แปลนหนีไฟ ───────┐
-ภาพดาวเทียม ─────┼─► rectify_plans.py ─► building.py ─► generate_datapack.py ─► Minecraft datapack
-ภาพถ่าย & 360° ──┘                            │
-                                              └─► preview_model.py ─► หน้าโมเดล 3 มิติแบบออฟไลน์
-```
+| อาการ | วิธีตรวจ |
+| --- | --- |
+| PowerShell หา `py` หรือ `java` ไม่เจอ | ปิดแล้วเปิด PowerShell ใหม่หลังติดตั้ง ถ้าลง Python แบบมี PATH แต่ไม่มี Launcher ให้ใช้ `python --version` และ `python .\server\setup_server.py` |
+| ขึ้น `can't open file` หรือ `paper.jar was not found` | เปิด PowerShell จากโฟลเดอร์ที่แตกไฟล์แล้ว รันขั้นที่ 2 และรอจนเห็น **Setup complete!** |
+| ค้างที่ Geyser หลายนาที | ตรวจ `server/logs/latest.log` และการเชื่อมต่ออินเทอร์เน็ตของเครื่องเซิร์ฟเวอร์ ดู [คู่มือตั้งค่า Geyser](https://geysermc.org/wiki/geyser/setup/?host=self&platform=paper) |
+| เซิร์ฟเวอร์แจ้งเรื่อง EULA | ตรวจว่า **server/eula.txt** มี `eula=true` คำสั่งในขั้นที่ 3 จะสร้างไฟล์ชื่อที่ถูกต้อง |
+| ขึ้น `Unknown function if_buu:build_all` | พิมพ์ `datapack list enabled` ในหน้าต่างเซิร์ฟเวอร์ แล้วตรวจว่ามี `file/if_buu_1to1` หากติดตั้งใหม่และยังไม่มี ให้ปิดเซิร์ฟเวอร์แล้วรันขั้นที่ 2 อีกครั้ง |
+| เครื่องอื่นเข้าไม่ได้ | เปิดหน้าต่างเซิร์ฟเวอร์ไว้ ใช้ IPv4 ล่าสุดของเครื่องเซิร์ฟเวอร์ และเช็กว่าอยู่ใน LAN เดียวกัน สำหรับ Bedrock ให้เช็กพอร์ต 19132 ทั้ง TCP และ UDP ดู [คู่มือเชื่อมต่อของ Geyser](https://geysermc.org/wiki/geyser/setup/?host=self&platform=paper) |
+| เปิด BlueMap ได้แต่ยังไม่เห็นอาคาร | ตรวจ **accept-download: true** พิมพ์ `bluemap reload` รอให้เรนเดอร์ แล้วรีเฟรชหน้าเว็บ |
 
-ทุกบล็อกมาจากโค้ด ผนังผิดตรงไหนก็แก้บรรทัดเดียวแล้วสร้างใหม่
+</details>
 
-```text
-├── scripts/
-│   ├── building.py               # ตัวอาคาร เขียนเป็นเมตรบนกริดเสา
-│   ├── generate_datapack.py      # บริเวณรอบตึก ลิฟต์ และเขียนไฟล์ datapack
-│   ├── rectify_plans.py          # ดัดภาพแปลนลงกริดเมตร
-│   ├── preview_model.py          # สร้าง docs/model-review.html
-│   └── ...                       # ตัวช่วยดาวน์โหลดข้อมูลอ้างอิง / OSM
-├── world/datapacks/if_buu_1to1/  # Datapack พร้อมใช้
-├── server/                       # สคริปต์ติดตั้ง ไฟล์ตั้งค่าตัวอย่าง และชุดทดสอบ
-├── docs/                         # แผนงาน สเปกบล็อก ทำเนียบห้อง การวางผัง แหล่งข้อมูล
-└── data/building_spec.json       # ขนาดอาคารในรูปแบบที่โปรแกรมอ่านได้
-```
+## เล่นคนเดียวบน Java Edition
 
-รันชุดทดสอบในเซิร์ฟเวอร์ (เปิดและปิดเซิร์ฟเวอร์เอง จึงต้องปิดตัวที่รันอยู่ก่อน)
+1. สร้างโลก **ใหม่** ใน Java 1.21.11 แบบ **Creative** เปิดคำสั่ง และปิด **Generate Structures** เลือก **World → Superflat → Customize → Presets** วางค่าด้านล่างแล้วกดยืนยัน
 
-```bash
-python server/test_server.py
-```
+   ~~~text
+   minecraft:bedrock,58*minecraft:stone,4*minecraft:dirt,minecraft:grass_block;minecraft:plains
+   ~~~
 
-## 🚧 ข้อจำกัดที่ยังมี
+2. สร้างโลกแล้วออกมาหน้ารายชื่อโลก เลือกโลกนั้น กด **Edit → Open World Folder** คัดลอกโฟลเดอร์ [if_buu_1to1](world/datapacks/if_buu_1to1) จากโปรเจกต์ไปไว้ใน **datapacks** ของโลก เมื่อเปิด **datapacks/if_buu_1to1** ต้องเห็น **pack.mcmeta** และ **data**
+3. เข้าโลกเดิม แล้วพิมพ์คำสั่งชุดนี้ใน **ช่องแชตในเกม** รอสักครู่หลังบรรทัดที่สาม ให้ใช้กับโลกใหม่เท่านั้น เพราะคำสั่งสร้างจะเขียนทับบล็อกในพื้นที่
 
-ยินดีรับความช่วยเหลือ ทุกข้อต้องใช้ข้อมูลจากสถานที่จริง
+   ~~~mcfunction
+   /reload
+   /tp @s 31 0 5
+   /forceload add -64 -56 84 60
+   /execute positioned 0 0 0 run function if_buu:build_all
+   ~~~
 
-- [ ] **ชั้นใต้ดิน:** ยังไม่มีแปลน และยังไม่ใส่ทางรถลงเพราะไม่รู้ตำแหน่ง
-- [ ] **ชั้น 9:** ขนาดห้องมาจากผังย่อ ไม่ใช่แปลนตามสัดส่วน
-- [ ] **เลขห้อง DMI Lab:** วางไว้ที่ `IF-7T04` ชั่วคราว
-- [ ] **ความสูงชั้น:** รอแบบก่อสร้างจริงหรือการวัดหน้างาน
-- [ ] **ด้านตะวันตก:** อ้างอิงจากภาพดาวเทียมมุมเอียงเท่านั้น
-- [ ] **ทดสอบบนอุปกรณ์ Bedrock จริง:** การเข้าเกมและลิฟต์ทดสอบด้วยไคลเอนต์จำลองในเครื่องเดียวกันแล้ว ยังไม่ได้ลองมือถือหรือแท็บเล็ตที่ล็อกอินบัญชี Microsoft
-- [ ] **ลูกเล่นงาน Open House:** NPC นำชมและจุดตอบคำถาม
+## เที่ยวแต่ละชั้น
 
-## 🎉 BUU Open House & Innovation Hub 2026
+![ภาพตัดชั้น 7 เห็นผังห้องเรียน โถงลิฟต์ และห้องแล็บ](docs/images/readme-floor-07.png)
 
-> *"Informatics – A Place Fostering Your Creative Innovations"*
-> ค้นพบตัวตน สร้างอนาคต ไปกับโลกเทคโนโลยีไร้ขีดจำกัด
+*ภาพตัดชั้น 7 เรนเดอร์จากบล็อกชุดเดียวกับที่ใช้ในเกม*
 
-* 📅 **20–21 พฤศจิกายน พ.ศ. 2569** เวลา 09.00–16.30 น.
-* 📍 หอประชุมธำรงบัวศรี และ**ชั้น 7 อาคารคณะวิทยาการสารสนเทศ ม.บูรพา**
-* 🔬 AI Vision in Action · Robot Arm Controls *(Vision Lab)* · AI/AR/VR Testing · Industry 5.0 Demo *(DMI Lab)*
-* 🌐 [informatics.buu.ac.th](https://informatics.buu.ac.th)
+พิมพ์ `/trigger if_floor set 7` ในช่องแชตเพื่อไปชั้น 7 ใช้เลข **1–11** สำหรับชั้นบนดิน หรือ **99** สำหรับ B1 บนเซิร์ฟเวอร์ ผู้ดูแลส่งเมนูเลือกชั้นแบบคลิกได้ด้วย `execute as @a run function if_buu:elevator_menu` ในหน้าต่างเซิร์ฟเวอร์
 
-## 🙏 แหล่งข้อมูลและเครดิต
+| ชั้น | พื้นที่ที่เดินชมได้ |
+| --- | --- |
+| B1 | ลานจอดรถใต้ดิน |
+| 1–2 | หลังคาโค้งทางเข้า โถงกิจกรรม สโมสรนิสิต ห้องสมุด และสำนักงาน |
+| 3–6 | ห้องคอมพิวเตอร์ ห้องเรียน และห้องบรรยาย |
+| 7 | DMI Lab, FabLab / Vision Lab และ Creative Co-Working |
+| 8–9 | ห้องวิจัย Eastern Software Park และห้องพักอาจารย์ |
+| 10–11 | ห้องประชุมและห้องอเนกประสงค์ 280 ที่นั่ง |
 
-* [หน้าโครงการของ Architects 110](https://www.architects110.com/project/lecture-center-administrative-office-faculty-informatics-burapha-university/) — แบบและภาพถ่าย
-* [Informatics 360 VR Tour](https://www.informatics.buu.ac.th/?page_id=6718) และเอกสารเผยแพร่ของคณะ
-* [คลิปของคณะที่มีภาพโดรน](https://youtu.be/sZNbqHN57PM)
-* Esri World Imagery (รวม Wayback) และ Google Open Buildings
-* [PaperMC](https://papermc.io/), [GeyserMC](https://geysermc.org/), [BlueMap](https://github.com/BlueMap-Minecraft/BlueMap), [FastAsyncWorldEdit](https://github.com/IntellectualSites/FastAsyncWorldEdit)
+[รายชื่อห้องแต่ละชั้น](docs/03-floor-directory.md) · [วิธีวัดและวางผังอาคารลงกริด](docs/04-plan-registration.th.md)
 
-สัญญาอนุญาต MIT ครอบคลุมโค้ดและโมเดลใน repository นี้ ภาพถ่ายและเอกสารของบุคคลอื่นเป็นของเจ้าของเดิมและไม่ได้นำมาเผยแพร่ซ้ำ
+## เกี่ยวกับโมเดล
 
----
+โครงการนี้สร้างขึ้นสำหรับงาน **BUU Open House & Innovation Hub 2026** โมเดล v4 ใช้ฐาน 51 × 36 ม. จากแนวเสาและภาพดาวเทียม ความสูงชั้นทั่วไปประมาณ 4.35 ม. พื้นที่ B1 เป็นผังจำลอง ชั้น 9 อ้างอิงผังย่อ และตำแหน่ง DMI Lab ใช้ห้อง IF-7T04 ระหว่างรอยืนยันเลขห้อง
 
-<div align="center">
+- [รายละเอียดสถาปัตยกรรมและวัสดุในเกม](docs/02-architectural-spec.md)
+- [บัญชีแหล่งข้อมูลอาคารและความเชื่อมั่นของตัวเลข](docs/05-source-inventory.th.md)
+- [โค้ดโมเดล Python](scripts/building.py), [ตัวสร้าง datapack](scripts/generate_datapack.py) และ [คู่มือดูแลเซิร์ฟเวอร์](server/README.md)
 
-⭐ **อยากสร้างอาคารของตัวเองเป็นบล็อกบ้าง? กด Star แล้วนำไปต่อยอดได้เลย**
-
-</div>
+ภาพอาคารและภาพตัดเรนเดอร์จากบล็อกของโครงการ ตราสัญลักษณ์มาจาก [หน้าตราและสัญลักษณ์ของคณะ](https://www.informatics.buu.ac.th/?page_id=133) ดู [แนวทางการใช้ตราของมหาวิทยาลัย](https://www.buu.ac.th/buuasset/) [สัญญาอนุญาต MIT](LICENSE) ครอบคลุมโค้ดและโมเดล ส่วนตราสัญลักษณ์เป็นสิทธิ์ของคณะและมหาวิทยาลัย

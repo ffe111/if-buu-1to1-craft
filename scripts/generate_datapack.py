@@ -155,10 +155,8 @@ def gen_campus_context() -> list[str]:
 
 def gen_interactive_openhouse() -> dict[str, list[str]]:
     init_cmds = [
-        "# Setup Open House /trigger elevator scoreboard and spawn origin marker",
+        "# Enable the Open House elevator when the datapack loads",
         "scoreboard objectives add if_floor trigger",
-        "kill @e[type=minecraft:marker,tag=if_buu_origin]",
-        'summon minecraft:marker ~0 ~0 ~0 {Tags:["if_buu_origin"]}',
         "scoreboard players enable @a if_floor",
     ]
 
@@ -270,6 +268,8 @@ def main():
             "function if_buu:01_site_road",
             *[f"function if_buu:{n}" for n in PARTS],
             "function if_buu:09_campus_context",
+            "kill @e[type=minecraft:marker,tag=if_buu_origin]",
+            'summon minecraft:marker ~0 ~0 ~0 {Tags:["if_buu_origin"]}',
             "function if_buu:init_openhouse",
             'tellraw @a {"text":"[IF-BUU 1:1 v4.0] Built complete 1F-11F Faculty of Informatics 1:1!","color":"aqua"}',
         ],

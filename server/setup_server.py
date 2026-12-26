@@ -17,7 +17,7 @@ DATAPACK_SRC = PROJECT_DIR / "world" / "datapacks" / "if_buu_1to1"
 PLUGINS_DIR = SERVER_DIR / "plugins"
 DATAPACK_DST = SERVER_DIR / "world" / "datapacks" / "if_buu_1to1"
 
-UA = "BUU-Openhouse-Minecraft/1.0"
+UA = "BUU-Openhouse-Minecraft/4.0 (https://github.com/ffe111/if-buu-1to1-craft)"
 
 
 def fetch_json(url: str):
@@ -63,7 +63,10 @@ def configure_geyser():
     cfg = PLUGINS_DIR / "Geyser-Spigot" / "config.yml"
     if not cfg.exists():  # Geyser fills in every other default on first start
         cfg.parent.mkdir(parents=True, exist_ok=True)
-        cfg.write_text("java:\n  auth-type: floodgate\nconfig-version: 12\n", encoding="utf-8")
+        cfg.write_text(
+            "bedrock:\n  transport: nethernet\njava:\n  auth-type: floodgate\nconfig-version: 12\n",
+            encoding="utf-8",
+        )
     else:
         text = cfg.read_text(encoding="utf-8")
         cfg.write_text(re.sub(r"(?m)^(  auth-type:).*$", r"\1 floodgate", text), encoding="utf-8")
@@ -119,9 +122,8 @@ def main():
 
     print("\nSetup complete! Next steps:")
     print("  1) Accept the Minecraft EULA by creating server/eula.txt with: eula=true")
-    print("  2) Run start_server.bat")
-    print("  3) In server console, run: forceload add -64 -56 84 60, then: execute positioned 0 0 0 run function if_buu:build_all")
-    print("  4) Open BlueMap 3D Web Viewer at http://localhost:8100")
+    print("  2) Run server/start_server.bat and wait for the server console to say Done.")
+    print("  3) Follow the README to build the site once and optionally turn on BlueMap.")
 
 
 if __name__ == "__main__":
